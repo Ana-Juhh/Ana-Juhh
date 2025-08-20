@@ -6,7 +6,7 @@
 
 ###
 
-<p align="left">💻 Sou formada em Análise e Desenvolvimento de Sistemas e apaixonada por desenvolvimento web.  <br>🌸 Tenho familiaridade com HTML, CSS, JavaScript, Bootstrap e Figma, além de conhecimentos básicos em Java, Python, SQL, C e C#.  <br>🎯 Meu objetivo é evoluir como **desenvolvedora front-end** (ou full stack) e transformar ideias em soluções digitais criativas.</p>
+<p align="left">💻 Sou formada em Análise e Desenvolvimento de Sistemas e apaixonada por desenvolvimento web.  <br>🌸 Tenho familiaridade com HTML, CSS, JavaScript, Bootstrap e Figma, além de conhecimentos básicos em Java, Python, SQL, C e C#.  <br>🎯 Meu objetivo é evoluir como desenvolvedora front-end (ou full stack) e transformar ideias em soluções digitais criativas.</p>
 
 ###
 
